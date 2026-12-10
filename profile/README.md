@@ -93,6 +93,15 @@ We select technologies according to product requirements, security, maintainabil
 - **TikTok:** https://www.tiktok.com/@m.gh.al.2006
 - **Location:** Yemen
 
+
+## M.GH.AL Organizations | منظمات المنظومة
+
+Alaosimi Business Systems is the business-software organization within the M.GH.AL ecosystem. The ecosystem also includes a separate education and technology organization:
+
+- **[Alosimi Education & Technology](https://github.com/Alosimi-Education-Technology)** — academic software, student systems, and educational technology.
+- **[M.GH.AL GitHub Profile](https://github.com/mghalaosimi-web)** — the founder's professional profile and broader project portfolio.
+- **[Official Website](https://mghalaosimi-web.vercel.app)** — portfolio and professional information.
+
 ## M.GH.AL ecosystem
 
 Alaosimi Business Systems is the business-software branch of the **M.GH.AL Technology Ecosystem**.
