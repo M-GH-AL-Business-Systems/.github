@@ -8,7 +8,7 @@
 **Engineering Business Software. Empowering Operations.**  
 *هندسة برمجيات الأعمال وتمكين العمليات.*
 
-[Website](https://mghalaosimi-web.vercel.app) · [Email](mailto:m.gh.alaosimi@gmail.com) · [GitHub](https://github.com/mghalaosimi-web) · [LinkedIn](https://www.linkedin.com/in/mohammed-alaosimi-038155443/) · [ORCID](https://orcid.org/0009-0000-6007-3170)
+[Website](https://mghalaosimi-web.vercel.app) · [GitHub](https://github.com/mghalaosimi-web) · [LinkedIn](https://www.linkedin.com/in/mohammed-alaosimi-038155443/) · [ORCID](https://orcid.org/0009-0000-6007-3170) · [Credly](https://www.credly.com/users/mohammed-ghaleb-al-aosimi) · [Instagram](https://www.instagram.com/q_v94/) · [TikTok](https://www.tiktok.com/@m.gh.al.2006) · [Email](mailto:m.gh.alaosimi@gmail.com)
 
 ![Focus](https://img.shields.io/badge/Focus-Business%20%26%20Enterprise%20Software-172B4D?style=flat-square)
 ![Engineering](https://img.shields.io/badge/Approach-Quality%20%7C%20Security%20%7C%20Integrity-315A85?style=flat-square)
@@ -88,11 +88,17 @@ We select technologies according to product requirements, security, maintainabil
 - **GitHub:** https://github.com/mghalaosimi-web
 - **LinkedIn:** https://www.linkedin.com/in/mohammed-alaosimi-038155443/
 - **ORCID:** https://orcid.org/0009-0000-6007-3170
+- **Credly:** https://www.credly.com/users/mohammed-ghaleb-al-aosimi
+- **Instagram:** https://www.instagram.com/q_v94/
+- **TikTok:** https://www.tiktok.com/@m.gh.al.2006
 - **Location:** Yemen
 
 ## M.GH.AL ecosystem
 
-Alaosimi Business Systems is the business-software branch of the **M.GH.AL** technology ecosystem.
+Alaosimi Business Systems is the business-software branch of the **M.GH.AL Technology Ecosystem**.
+
+**Part of the M.GH.AL Technology Ecosystem**  
+Developed and maintained by **Mohammed Ghaleb Alaosimi**.
 
 **Building Systems. Engineering with Purpose.**
 
